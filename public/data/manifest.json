@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T01:20:27.295Z",
-  "asOf": "2026-12-02",
+  "generatedAt": "2026-12-05T08:13:38.723Z",
+  "asOf": "2026-12-04",
   "indexes": [
     {
       "slug": "neocloud-meltdown",
@@ -26,30 +26,28 @@
       "missingCount": 0,
       "staleCount": 0,
       "coveragePct": 1,
-      "liveDays": 27,
+      "liveDays": 29,
       "status": "live",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "total": {
-          "level": 92.68,
-          "dayPct": 0.035914,
-          "sincePct": -0.073178,
-          "ytdPct": -0.144955,
-          "oneYearPct": -0.246598,
+          "level": 83.66,
+          "dayPct": -0.099487,
+          "sincePct": -0.16343,
+          "ytdPct": -0.228218,
+          "oneYearPct": -0.367907,
           "simulatedYtd": true
         },
         "price": {
-          "level": 92.68,
-          "dayPct": 0.035914,
-          "sincePct": -0.073178,
-          "ytdPct": -0.145433,
-          "oneYearPct": -0.247019,
+          "level": 83.66,
+          "dayPct": -0.099487,
+          "sincePct": -0.16343,
+          "ytdPct": -0.228649,
+          "oneYearPct": -0.36826,
           "simulatedYtd": true
         }
       },
       "spark": [
-        168.51,
-        160.97,
         164.518,
         156.502,
         150.344,
@@ -107,7 +105,9 @@
         76.721,
         82.964,
         89.469,
-        92.682
+        92.682,
+        92.899,
+        83.657
       ],
       "health": {
         "missing": [],
@@ -138,30 +138,28 @@
       "missingCount": 0,
       "staleCount": 0,
       "coveragePct": 1,
-      "liveDays": 41,
+      "liveDays": 43,
       "status": "live",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "total": {
-          "level": 77.88,
-          "dayPct": -0.01701,
-          "sincePct": -0.221212,
-          "ytdPct": -0.086371,
-          "oneYearPct": -0.133018,
+          "level": 75.27,
+          "dayPct": -0.010658,
+          "sincePct": -0.247325,
+          "ytdPct": -0.117005,
+          "oneYearPct": -0.167352,
           "simulatedYtd": true
         },
         "price": {
-          "level": 77.44,
-          "dayPct": -0.017669,
-          "sincePct": -0.225588,
-          "ytdPct": -0.116864,
-          "oneYearPct": -0.166082,
+          "level": 74.84,
+          "dayPct": -0.010658,
+          "sincePct": -0.251586,
+          "ytdPct": -0.146511,
+          "oneYearPct": -0.199139,
           "simulatedYtd": true
         }
       },
       "spark": [
-        92.173,
-        93.862,
         93.076,
         91.709,
         90.949,
@@ -219,7 +217,9 @@
         80.038,
         81.406,
         79.227,
-        77.879
+        77.879,
+        76.078,
+        75.268
       ],
       "health": {
         "missing": [],
@@ -250,30 +250,28 @@
       "missingCount": 0,
       "staleCount": 0,
       "coveragePct": 1,
-      "liveDays": 41,
+      "liveDays": 43,
       "status": "live",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "total": {
-          "level": 64.02,
-          "dayPct": -0.016211,
-          "sincePct": -0.359794,
-          "ytdPct": 0.847723,
-          "oneYearPct": 0.964112,
+          "level": 62.32,
+          "dayPct": -0.06027,
+          "sincePct": -0.376795,
+          "ytdPct": 0.798657,
+          "oneYearPct": 0.823584,
           "simulatedYtd": true
         },
         "price": {
-          "level": 64.01,
-          "dayPct": -0.016249,
-          "sincePct": -0.359857,
-          "ytdPct": 0.843645,
-          "oneYearPct": 0.959423,
+          "level": 62.31,
+          "dayPct": -0.06027,
+          "sincePct": -0.376855,
+          "ytdPct": 0.794688,
+          "oneYearPct": 0.819404,
           "simulatedYtd": true
         }
       },
       "spark": [
-        88.452,
-        85.355,
         87.066,
         79.658,
         79.087,
@@ -331,7 +329,9 @@
         58.9,
         61.591,
         65.076,
-        64.021
+        64.021,
+        66.317,
+        62.321
       ],
       "health": {
         "missing": [],
@@ -362,30 +362,28 @@
       "missingCount": 0,
       "staleCount": 0,
       "coveragePct": 1,
-      "liveDays": 53,
+      "liveDays": 55,
       "status": "live",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "total": {
-          "level": 94.92,
-          "dayPct": 0.036503,
-          "sincePct": -0.050824,
-          "ytdPct": 1.280643,
-          "oneYearPct": 1.38815,
+          "level": 93,
+          "dayPct": -0.003582,
+          "sincePct": -0.070013,
+          "ytdPct": 1.234536,
+          "oneYearPct": 1.193752,
           "simulatedYtd": true
         },
         "price": {
-          "level": 94.91,
-          "dayPct": 0.036503,
-          "sincePct": -0.050864,
-          "ytdPct": 1.280247,
-          "oneYearPct": 1.387603,
+          "level": 92.99,
+          "dayPct": -0.003582,
+          "sincePct": -0.070053,
+          "ytdPct": 1.234148,
+          "oneYearPct": 1.19325,
           "simulatedYtd": true
         }
       },
       "spark": [
-        90.734,
-        87.819,
         88.503,
         90.192,
         91.695,
@@ -443,7 +441,9 @@
         86.522,
         90.035,
         91.575,
-        94.918
+        94.918,
+        93.333,
+        92.999
       ],
       "health": {
         "missing": [],
@@ -474,30 +474,28 @@
       "missingCount": 0,
       "staleCount": 0,
       "coveragePct": 1,
-      "liveDays": 56,
+      "liveDays": 58,
       "status": "live",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "total": {
-          "level": 114.63,
-          "dayPct": 0.00681,
-          "sincePct": 0.146261,
-          "ytdPct": 0.6314,
-          "oneYearPct": 0.600166,
+          "level": 128.2,
+          "dayPct": 0.023023,
+          "sincePct": 0.281994,
+          "ytdPct": 0.824582,
+          "oneYearPct": 0.758059,
           "simulatedYtd": true
         },
         "price": {
-          "level": 114.57,
-          "dayPct": 0.00681,
-          "sincePct": 0.145744,
-          "ytdPct": 0.626877,
-          "oneYearPct": 0.595169,
+          "level": 128.14,
+          "dayPct": 0.023023,
+          "sincePct": 0.281416,
+          "ytdPct": 0.819523,
+          "oneYearPct": 0.75257,
           "simulatedYtd": true
         }
       },
       "spark": [
-        92.471,
-        92.043,
         91.204,
         100,
         101.547,
@@ -555,7 +553,9 @@
         110.843,
         114.834,
         113.851,
-        114.626
+        114.626,
+        125.314,
+        128.199
       ],
       "health": {
         "missing": [],
@@ -586,30 +586,28 @@
       "missingCount": 0,
       "staleCount": 0,
       "coveragePct": 1,
-      "liveDays": 59,
+      "liveDays": 61,
       "status": "live",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "total": {
-          "level": 70.12,
-          "dayPct": 0.007514,
-          "sincePct": -0.298765,
-          "ytdPct": -0.046981,
-          "oneYearPct": 0.076828,
+          "level": 70.83,
+          "dayPct": -0.006904,
+          "sincePct": -0.291714,
+          "ytdPct": -0.037398,
+          "oneYearPct": 0.038485,
           "simulatedYtd": true
         },
         "price": {
-          "level": 70.05,
-          "dayPct": 0.007514,
-          "sincePct": -0.299545,
-          "ytdPct": -0.059375,
-          "oneYearPct": 0.060601,
+          "level": 70.75,
+          "dayPct": -0.006904,
+          "sincePct": -0.292502,
+          "ytdPct": -0.049916,
+          "oneYearPct": 0.022835,
           "simulatedYtd": true
         }
       },
       "spark": [
-        100,
-        93.607,
         94.014,
         91.038,
         90.048,
@@ -667,7 +665,9 @@
         67.894,
         68.166,
         69.601,
-        70.124
+        70.124,
+        71.321,
+        70.829
       ],
       "health": {
         "missing": [],
@@ -698,30 +698,28 @@
       "missingCount": 0,
       "staleCount": 0,
       "coveragePct": 1,
-      "liveDays": 60,
+      "liveDays": 62,
       "status": "live",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "total": {
-          "level": 75.53,
-          "dayPct": 0.000714,
-          "sincePct": -0.244666,
-          "ytdPct": 0.571295,
-          "oneYearPct": 0.558187,
+          "level": 73.57,
+          "dayPct": -0.052932,
+          "sincePct": -0.264278,
+          "ytdPct": 0.530496,
+          "oneYearPct": 0.466613,
           "simulatedYtd": true
         },
         "price": {
-          "level": 75.49,
-          "dayPct": 0.000682,
-          "sincePct": -0.245131,
-          "ytdPct": 0.567949,
-          "oneYearPct": 0.554288,
+          "level": 73.53,
+          "dayPct": -0.052942,
+          "sincePct": -0.26474,
+          "ytdPct": 0.52722,
+          "oneYearPct": 0.462954,
           "simulatedYtd": true
         }
       },
       "spark": [
-        99.755,
-        96.665,
         98.113,
         94.017,
         93.387,
@@ -779,7 +777,9 @@
         68.093,
         71.293,
         75.48,
-        75.533
+        75.533,
+        77.684,
+        73.572
       ],
       "health": {
         "missing": [],
@@ -810,30 +810,28 @@
       "missingCount": 0,
       "staleCount": 0,
       "coveragePct": 1,
-      "liveDays": 70,
+      "liveDays": 72,
       "status": "live",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "total": {
-          "level": 92.84,
-          "dayPct": 0.009398,
-          "sincePct": -0.071649,
-          "ytdPct": -0.003268,
-          "oneYearPct": -0.030928,
+          "level": 90.21,
+          "dayPct": -0.019703,
+          "sincePct": -0.097904,
+          "ytdPct": -0.031456,
+          "oneYearPct": -0.059116,
           "simulatedYtd": true
         },
         "price": {
-          "level": 92.42,
-          "dayPct": 0.009398,
-          "sincePct": -0.075763,
-          "ytdPct": -0.019842,
-          "oneYearPct": -0.048453,
+          "level": 89.81,
+          "dayPct": -0.019703,
+          "sincePct": -0.101902,
+          "ytdPct": -0.047562,
+          "oneYearPct": -0.076131,
           "simulatedYtd": true
         }
       },
       "spark": [
-        101.38,
-        100.354,
         99.256,
         98.684,
         97.806,
@@ -891,7 +889,9 @@
         89.454,
         90.206,
         91.971,
-        92.835
+        92.835,
+        92.023,
+        90.21
       ],
       "health": {
         "missing": [],
@@ -922,30 +922,28 @@
       "missingCount": 0,
       "staleCount": 0,
       "coveragePct": 1,
-      "liveDays": 75,
+      "liveDays": 77,
       "status": "live",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "total": {
-          "level": 79.84,
-          "dayPct": -0.023925,
-          "sincePct": -0.201649,
-          "ytdPct": 0.451213,
-          "oneYearPct": 0.463105,
+          "level": 79,
+          "dayPct": -0.047711,
+          "sincePct": -0.210004,
+          "ytdPct": 0.436024,
+          "oneYearPct": 0.400942,
           "simulatedYtd": true
         },
         "price": {
-          "level": 79.7,
-          "dayPct": -0.023925,
-          "sincePct": -0.203007,
-          "ytdPct": 0.437014,
-          "oneYearPct": 0.448173,
+          "level": 78.87,
+          "dayPct": -0.047711,
+          "sincePct": -0.211348,
+          "ytdPct": 0.421975,
+          "oneYearPct": 0.386645,
           "simulatedYtd": true
         }
       },
       "spark": [
-        92.234,
-        90.362,
         92.515,
         88.214,
         88.338,
@@ -1003,7 +1001,9 @@
         75.297,
         78.124,
         81.792,
-        79.835
+        79.835,
+        82.958,
+        79
       ],
       "health": {
         "missing": [],
@@ -1034,30 +1034,28 @@
       "missingCount": 0,
       "staleCount": 0,
       "coveragePct": 1,
-      "liveDays": 114,
+      "liveDays": 116,
       "status": "live",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "total": {
-          "level": 76.08,
-          "dayPct": -0.008136,
-          "sincePct": -0.239245,
-          "ytdPct": 0.426457,
-          "oneYearPct": 0.533187,
+          "level": 74.56,
+          "dayPct": -0.03211,
+          "sincePct": -0.254425,
+          "ytdPct": 0.397993,
+          "oneYearPct": 0.442633,
           "simulatedYtd": true
         },
         "price": {
-          "level": 75.89,
-          "dayPct": -0.008213,
-          "sincePct": -0.241104,
-          "ytdPct": 0.419477,
-          "oneYearPct": 0.525279,
+          "level": 74.38,
+          "dayPct": -0.03211,
+          "sincePct": -0.256247,
+          "ytdPct": 0.391153,
+          "oneYearPct": 0.435196,
           "simulatedYtd": true
         }
       },
       "spark": [
-        87.713,
-        85.462,
         88.221,
         84.161,
         83.822,
@@ -1115,7 +1113,9 @@
         70.723,
         73.051,
         76.699,
-        76.075
+        76.075,
+        77.031,
+        74.557
       ],
       "health": {
         "missing": [],
@@ -1124,8 +1124,8 @@
     }
   ],
   "health": {
-    "lastRun": "2026-12-04T01:20:27.295Z",
-    "asOf": "2026-12-02",
+    "lastRun": "2026-12-05T08:13:38.723Z",
+    "asOf": "2026-12-04",
     "source": "Yahoo Finance",
     "indexCount": 10,
     "symbolCount": 222,
