@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:44:47.774Z",
+  "generatedAt": "2026-12-16T11:51:41.865Z",
   "asOf": "2026-12-14",
   "indexes": [
     {
@@ -819,7 +819,7 @@
           "dayPct": 0.018111,
           "sincePct": -0.119193,
           "ytdPct": -0.054314,
-          "oneYearPct": -0.056427,
+          "oneYearPct": -0.056426,
           "simulatedYtd": true
         },
         "price": {
@@ -1124,7 +1124,7 @@
     }
   ],
   "health": {
-    "lastRun": "2026-12-15T19:44:47.774Z",
+    "lastRun": "2026-12-16T11:51:41.865Z",
     "asOf": "2026-12-14",
     "source": "Yahoo Finance",
     "indexCount": 10,
