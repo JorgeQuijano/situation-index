@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:26:51.860Z",
+  "generatedAt": "2027-01-02T06:55:26.679Z",
   "asOf": "2026-12-31",
   "indexes": [
     {
@@ -255,19 +255,19 @@
       "latest": {
         "date": "2026-12-31",
         "total": {
-          "level": 59.6,
-          "dayPct": -0.015306,
-          "sincePct": -0.404021,
-          "ytdPct": 0.720079,
-          "oneYearPct": 0.720079,
+          "level": 59.63,
+          "dayPct": -0.014853,
+          "sincePct": -0.403747,
+          "ytdPct": 0.720871,
+          "oneYearPct": 0.720871,
           "simulatedYtd": true
         },
         "price": {
-          "level": 59.58,
-          "dayPct": -0.015306,
-          "sincePct": -0.404224,
-          "ytdPct": 0.715866,
-          "oneYearPct": 0.715866,
+          "level": 59.61,
+          "dayPct": -0.014853,
+          "sincePct": -0.403949,
+          "ytdPct": 0.716655,
+          "oneYearPct": 0.716655,
           "simulatedYtd": true
         }
       },
@@ -331,7 +331,7 @@
         62.171,
         61.021,
         60.524,
-        59.598
+        59.625
       ],
       "health": {
         "missing": [],
@@ -928,18 +928,18 @@
         "date": "2026-12-31",
         "total": {
           "level": 77.01,
-          "dayPct": -0.007925,
-          "sincePct": -0.229887,
-          "ytdPct": 0.399883,
-          "oneYearPct": 0.399883,
+          "dayPct": -0.007883,
+          "sincePct": -0.229854,
+          "ytdPct": 0.399942,
+          "oneYearPct": 0.399942,
           "simulatedYtd": true
         },
         "price": {
-          "level": 76.85,
-          "dayPct": -0.007995,
-          "sincePct": -0.231464,
-          "ytdPct": 0.385705,
-          "oneYearPct": 0.385705,
+          "level": 76.86,
+          "dayPct": -0.007953,
+          "sincePct": -0.231432,
+          "ytdPct": 0.385763,
+          "oneYearPct": 0.385763,
           "simulatedYtd": true
         }
       },
@@ -1003,7 +1003,7 @@
         77.949,
         78.37,
         77.627,
-        77.011
+        77.015
       ],
       "health": {
         "missing": [],
@@ -1124,7 +1124,7 @@
     }
   ],
   "health": {
-    "lastRun": "2027-01-01T07:26:51.860Z",
+    "lastRun": "2027-01-02T06:55:26.679Z",
     "asOf": "2026-12-31",
     "source": "Yahoo Finance",
     "indexCount": 10,
